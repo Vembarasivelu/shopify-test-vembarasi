@@ -1,6 +1,6 @@
 Shopify Hiring Test – Vembarasi
 
-Live Preview Store:** vembarasi-v-48-teststore.myshopify.com  
+Live Preview Store:**https://vembarasi-v-48-teststore.myshopify.com  
 Password (if prompted):vembarasiv123 
 
  Task Overview
