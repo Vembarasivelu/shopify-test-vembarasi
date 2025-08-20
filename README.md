@@ -1,6 +1,6 @@
 Shopify Hiring Test – Vembarasi
 
-Live Preview Store:** https://VEM Life-style.myshopify.com  
+Live Preview Store:** https://VEMLife-style.myshopify.com  
 Password (if prompted):vembarasiv123 
 
  Task Overview
